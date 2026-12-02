@@ -1,23 +1,24 @@
-name: Dispatcher
+name: Docker Dispatcher
 
 on:
   workflow_dispatch:
     inputs:
-      image_name:
-        description: "Docker Image Name"
+      version:
+        description: "Docker Image Version"
         required: true
+        default: "v1.0.0"
         type: string
 
-      image_tag:
-        description: "Docker Image Tag"
+      upload_to_dockerhub:
+        description: "Are you sure you want to upload to Docker Hub?"
         required: true
-        default: "latest"
-        type: string
+        default: false
+        type: boolean
 
 jobs:
-  call-workflow:
-    uses: ./.github/workflows/docker-build-push.yml
+  call-docker-workflow:
+    uses: ./.github/workflows/docker-workflow.yml
     with:
-      image_name: ${{ inputs.image_name }}
-      image_tag: ${{ inputs.image_tag }}
+      version: ${{ inputs.version }}
+      upload_to_dockerhub: ${{ inputs.upload_to_dockerhub }}
     secrets: inherit

@@ -1,0 +1,20 @@
+{
+  "customers" : [ {
+    "ecifId" : "1000000001",
+    "legalName" : "COMPANY_1",
+    "approved" : false,
+    "streetName" : "1 TEST STREET",
+    "city" : "TORONTO",
+    "postalCode" : "P0X1C0",
+    "province" : "ON"
+  },{
+    "ecifId" : "1000000002",
+    "legalName" : "COMPANY_2",
+    "approved" : false,
+    "streetName" : "2 TEST STREET",
+    "city" : "TORONTO",
+    "postalCode" : "P0X1C0",
+    "province" : "ON"
+  }
+ ]
+}

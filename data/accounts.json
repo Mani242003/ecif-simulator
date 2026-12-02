@@ -1,0 +1,15 @@
+{
+  "accounts" : [ {
+    "ecifId" : "1000000001",
+    "transit" : "44488",
+    "accountNumber" : "6938648",
+    "approved" : false,
+    "type" : "DEP"
+  }, {
+    "ecifId" : "1000000001",
+    "transit" : "20167",
+    "accountNumber" : "8009581",
+    "approved" : false,
+    "type" : "CREDIT"
+  } ]
+}
